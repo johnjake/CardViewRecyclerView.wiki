@@ -1,0 +1,2 @@
+Sample on Collapsing Appbar with cardview and RecyclerView-for providing a limited window into a large data set.
+![](https://firebasestorage.googleapis.com/v0/b/travelguideph-152709.appspot.com/o/ezgif.com-optimize.gif?alt=media&token=b4580920-1ad0-4f28-8759-7acbd53d2d34)
